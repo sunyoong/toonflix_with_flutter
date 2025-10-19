@@ -20,8 +20,10 @@ class App extends StatelessWidget {
       home: Scaffold(
         backgroundColor: Color.fromRGBO(48, 48, 48, 0),
         body: Padding(
-          padding: EdgeInsetsGeometry.only(right: 30),
+          // 양쪽 여백
+          padding: EdgeInsetsGeometry.symmetric(horizontal: 40),
           child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               SizedBox(height: 50),
               Row(
@@ -49,6 +51,54 @@ class App extends StatelessWidget {
                   ),
                 ],
               ),
+              SizedBox(height: 120),
+              Text(
+                'Total Balance', 
+                style: TextStyle(
+                color: Color.fromRGBO(255, 255, 255, 0.5),
+                fontSize: 22,
+              )),
+              SizedBox(height: 5),
+              Text(
+                '\$5 194 382', 
+                style: TextStyle(
+                color: Colors.white,
+                fontSize: 48,
+                fontWeight:FontWeight.w800,
+              )),
+              SizedBox(height: 10,),
+              Row(children: [
+                Container(
+                  child: Padding(
+                    padding: EdgeInsetsGeometry.symmetric(horizontal: 40, vertical: 15), 
+                    child:  Text(
+                    'Transfer', 
+                    style: TextStyle(
+                    color: Colors.black,
+                    fontSize: 18),
+                    ),
+                  ),
+                  decoration: BoxDecoration(
+                    color: Color(0XFFf2b333),
+                    borderRadius: BorderRadius.circular(30),
+                ),),
+                SizedBox(width: 20,),
+                Container(
+                  child: Padding(
+                    padding: EdgeInsetsGeometry.symmetric(horizontal: 40, vertical: 15), 
+                    child:  Text(
+                    'Request', 
+                    style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 18),
+                    ),
+                  ),
+                  decoration: BoxDecoration(
+                    color: Color(0XFF181818),
+                    borderRadius: BorderRadius.circular(30),
+                ),)
+              ],)
+              
             ],
           ),
         ),
